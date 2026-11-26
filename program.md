@@ -34,7 +34,7 @@ the latest version of the program.
 | Time | Program |
 |---|---|
 | 08:30–09:00 | Arrival and coffee |
-| 09:00–09:30 | Keynote: Philipp Reißel, CEO of amber |
+| 09:00–09:30 | Keynote: Philipp Reißel, CEO of amber, "The journey of amber - from Aachen to Europe" |
 | 09:30–11:00 | Challenge workshops in four parallel groups |
 | 11:00–11:20 | Coffee break |
 | 11:20–12:00 | Group presentations |
